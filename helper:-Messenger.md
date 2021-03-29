@@ -142,26 +142,40 @@ public class PrivateMessageSystem {
 
 `ReqRespChannel`s are an extended abstraction over `ConversationChannel`s which make it super easy to send and receive requests over the network.
 
-For example, if you had a core "hub" server which held updated player leaderboard positions, and lots of separate "minigame" servers which sometimes needed to query this data:
+For example, if you had a core "hub" server which held player balances in memory, and lots of separate "minigame" servers on which sometimes players needed to make purchases:
 
+(of course, in this situation you should probably store balances in a database.. it's just an example)
+
+First, setup a channel. This process is the same for both the hub and minigame servers.
 ```java
-// setup channel
-ReqRespChannel<UUID, Integer> channel = messenger.getReqRespChannel("leaderboard-info", UUID.class, Integer.class);
+ReqRespChannel<WithdrawRequest, Boolean> channel = messenger.getReqRespChannel(
+        "eco-withdraw", WithdrawRequest.class, Boolean.class
+);
 ```
 
-Channel setup is the same on both servers, then, on the hub server, register a response handler:
+On the hub server, register a response handler:
 
 ```java
-Map<UUID, Integer> positions = new HashMap<>();
-channel.responseHandler(uuid -> positions.getOrDefault(uuid, -1));
+Map<UUID, Integer> balances = new HashMap<>();
+channel.responseHandler(request -> {
+    int balance = balances.getOrDefault(request.playerId, 0);
+    if (balance - request.amount >= 0) {
+        balances.put(request.playerId, balance - request.amount);
+        return true;
+    } else {
+        return false;
+    }
+});
 ```
 
 And on the mini-game server, make a request:
 ```java
-Promise<Integer> response = channel.request(player.getUniqueId());
-response.thenAcceptAsync(pos -> {
-    if (pos < 100) {
-        Bukkit.broadcastMessage(player.getName() + " is at position #" + pos + " on the leaderboard!");
+Promise<Boolean> response = channel.request(new WithdrawRequest(player.getUniqueId(), 100));
+response.thenAcceptAsync(res -> {
+    if (res) {
+        // TODO: reward player purchase
+    } else {
+        player.sendMessage("Sorry, you don't have enough money!");
     }
 });
 ```

@@ -137,3 +137,35 @@ public class PrivateMessageSystem {
 
 }
 ```
+
+### ReqResp
+
+`ReqRespChannel`s are an extended abstraction over `ConversationChannel`s which make it super easy to send and receive requests over the network.
+
+For example, if you had a core "hub" server which held updated player leaderboard positions, and lots of separate "minigame" servers which sometimes needed to query this data:
+
+```java
+// setup channel
+ReqRespChannel<UUID, Integer> channel = messenger.getReqRespChannel("leaderboard-info", UUID.class, Integer.class);
+```
+
+Channel setup is the same on both servers, then, on the hub server, register a response handler:
+
+```java
+Map<UUID, Integer> positions = new HashMap<>();
+channel.responseHandler(uuid -> positions.getOrDefault(uuid, -1));
+```
+
+And on the mini-game server, make a request:
+```java
+Promise<Integer> response = channel.request(player.getUniqueId());
+response.thenAcceptAsync(pos -> {
+    if (pos < 100) {
+        Bukkit.broadcastMessage(player.getName() + " is at position #" + pos + " on the leaderboard!");
+    }
+});
+```
+
+Timeouts are handled automatically - the Promise will complete exceptionally with a TimeoutException if a reply is not received after 5 seconds.
+
+Of course, the request/response types can be whatever you want, as long as GSON can serialize them, you're good!

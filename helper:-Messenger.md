@@ -148,6 +148,16 @@ For example, if you had a core "hub" server which held player balances in memory
 
 First, setup a channel. This process is the same for both the hub and minigame servers.
 ```java
+class WithdrawRequest {
+    final UUID playerId;
+    final int amount;
+
+    WithdrawRequest(UUID playerId, int amount) {
+        this.playerId = playerId;
+        this.amount = amount;
+    }
+}
+
 ReqRespChannel<WithdrawRequest, Boolean> channel = messenger.getReqRespChannel(
         "eco-withdraw", WithdrawRequest.class, Boolean.class
 );

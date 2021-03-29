@@ -170,6 +170,7 @@ Map<UUID, Integer> balances = new HashMap<>();
 channel.responseHandler(request -> {
     int balance = balances.getOrDefault(request.playerId, 0);
     if (balance - request.amount >= 0) {
+        // pls don't ever implement economy like this lol
         balances.put(request.playerId, balance - request.amount);
         return true;
     } else {

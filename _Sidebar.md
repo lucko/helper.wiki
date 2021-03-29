@@ -12,7 +12,7 @@
 * [Terminables](https://github.com/lucko/helper/wiki/helper:-Terminables)
 * [Messenger](https://github.com/lucko/helper/wiki/helper:-Messenger)
   * [Channels]()
-  * [Conversation Channels]()
+  * [Conversation Channels](https://github.com/lucko/helper/wiki/helper:-Messenger#conversations)
 * [Extended Plugin]()
   * [Plugin Annotations](https://github.com/lucko/helper/wiki/helper:-Plugin-Annotations)
   * [Maven Annotations](https://github.com/lucko/helper/wiki/helper:-Maven-Annotations)

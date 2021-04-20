@@ -24,54 +24,54 @@
   * [`Plugin Annotations`](https://github.com/lucko/helper/wiki/helper:-Plugin-Annotations) - automatically create plugin.yml files for your projects using annotations
   * [`Maven Annotations`](https://github.com/lucko/helper/wiki/helper:-Maven-Annotations) - download & install maven dependencies at runtime
 * [`Serialization`](https://github.com/lucko/helper/wiki/helper:-Serialization) - immutable and GSON compatible alternatives for common Bukkit objects
-* [`Item`](null) - useful classes for working with ItemStacks
+* `Item` - useful classes for working with ItemStacks
 * [`Menu`](https://github.com/lucko/helper/wiki/helper:-GUI) - lightweight and highly adaptable menu abstractions
-  * [`Gui`]() - easy to use class for creating menus using a chest interface
-  * [`Paginated Gui`]() - automatic pagination of menu items
-  * [`Menu Scheming`]() - easily design menu layouts without having to worry about slot ids
+  * `Gui` - easy to use class for creating menus using a chest interface
+  * `Paginated Gui` - automatic pagination of menu items
+  * `Menu Scheming` - easily design menu layouts without having to worry about slot ids
 
 ### Services
 
 * [`Scoreboard`](https://github.com/lucko/helper/wiki/helper:-Scoreboard) - extended scoreboard api with asynchronous implementation using ProtocolLib
-* [`Bossbar`]() - fluent boss bar utility
-* [`Hologram`]() - easily create and manage floating text displays backed by armor stands
-* [`Sign Prompt`]() - receive input from players via sign prompts
-* [`BungeeCord`]() - callback based API for BungeeCord's plugin messaging specification
+* `Bossbar` - fluent boss bar utility
+* `Hologram` - easily create and manage floating text displays backed by armor stands
+* `Sign Prompt` - receive input from players via sign prompts
+* `BungeeCord` - callback based API for BungeeCord's plugin messaging specification
 * [`Profiles`](https://github.com/lucko/helper/wiki/helper:-Profiles) - a lookup repository and cache for player uuid & name profiles
-* [`Npc`]() - simplified API for managing static player NPCs with click callbacks
+* `Npc` - simplified API for managing static player NPCs with click callbacks
 
 ### Utilities
 
 * [`Random`](https://github.com/lucko/helper/wiki/helper:-Random) - make random selections from collections of weighted elements
 * [`Bucket`](https://github.com/lucko/helper/wiki/helper:-Bucket) - sets of distributed and uniformly partitioned elements
-* [`Cache`]() - useful cache classes
-* [`Config`]() - simplified API for interacting with 'configurate' configs
-* [`Cooldown`]() - simple utility for managing "timeouts" or defined waiting periods
-* [`Predicates`]() - a number of useful Predicate implementations
-* [`Numbers`]() - utilities to aid with the parsing of various types of number
-* [`Gson`]() - provides a shared Gson instance, as well as a number of extra TypeAdapters for serialising Bukkit objects using Gson
-* [`Reflect`]() - reflection made easy
-* [`Text`]() - Utilities for working with Text Components and formatted text strings.
+* `Cache` - useful cache classes
+* `Config` - simplified API for interacting with 'configurate' configs
+* `Cooldown` - simple utility for managing "timeouts" or defined waiting periods
+* `Predicates` - a number of useful Predicate implementations
+* `Numbers` - utilities to aid with the parsing of various types of number
+* `Gson` - provides a shared Gson instance, as well as a number of extra TypeAdapters for serialising Bukkit objects using Gson
+* `Reflect` - reflection made easy
+* `Text` - Utilities for working with Text Components and formatted text strings.
 
 ## helper-sql
-* [`helper-sql plugin`]()
-* [`SqlProvider`]()
-* [`Sql`]()
+* `helper-sql plugin`
+* `SqlProvider`
+* `Sql`
 
 ## helper-redis
-* [`helper-redis plugin`]()
-* [`RedisProvider`]()
-* [`Redis`]()
+* `helper-redis plugin`
+* `RedisProvider`
+* `Redis`
 
 ## helper-mongo
-* [`helper-mongo plugin`]()
-* [`MongoProvider`]()
-* [`Mongo`]()
+* `helper-mongo plugin`
+* `MongoProvider`
+* `Mongo`
 
 ## helper-lilypad
-* [`LilyPad`]()
-* [`LilyPadNetwork`]()
-* [`RedirectSystem`]()
+* `LilyPad`
+* `LilyPadNetwork`
+* `RedirectSystem`
 
 ## helper-js
 * [`Introduction`](https://github.com/lucko/helper/wiki/helper-js:-Introduction)

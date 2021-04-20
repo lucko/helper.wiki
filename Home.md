@@ -2,6 +2,8 @@
 
 ⚠️ **Note:** some wiki pages have not yet been written. I'd like to complete them all, but haven't found the time/motivation to do so just yet. Of course, this is a *wiki*, so you could contribute/edit the pages too! ⚠️
 
+In the meantime, there are [Javadocs](https://github.com/lucko/helper#modules) and the [source code](https://github.com/lucko/helper#modules) which you can read.
+
 💬 Use [Discord](https://discordapp.com/invite/Rnbpc7s) to ask questions. 💬
 
 # Navigation

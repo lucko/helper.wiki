@@ -1,6 +1,8 @@
-![](https://i.imgur.com/zllxTFp.png)
+![](https://i.imgur.com/zllxTFp.png) 
 
-💬 Use [Discord](https://discordapp.com/invite/Rnbpc7s) to ask questions. 💬 
+⚠️ **Note:** some wiki pages have not yet been written. I'd like to complete them all, but haven't found the time/motivation to do so just yet. Of course, this is a *wiki*, so you could contribute/edit the pages too! ⚠️
+
+💬 Use [Discord](https://discordapp.com/invite/Rnbpc7s) to ask questions. 💬
 
 # Navigation
 ## General

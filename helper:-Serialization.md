@@ -20,7 +20,7 @@ public class DemoStorageHandler extends FileStorageHandler<Map<String, String>> 
     private static final Splitter SPLITTER = Splitter.on('=');
 
     public DemoStorageHandler(JavaPlugin plugin) {
-        super("demo", ",json", plugin.getDataFolder());
+        super("demo", ".json", plugin.getDataFolder());
     }
 
     @Override

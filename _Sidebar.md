@@ -14,56 +14,19 @@
   * [Channels](https://github.com/lucko/helper/wiki/helper:-Messenger)
   * [Conversation Channels](https://github.com/lucko/helper/wiki/helper:-Messenger#conversations)
   * [ReqResp Channels](https://github.com/lucko/helper/wiki/helper:-Messenger#reqresp)
-* [Extended Plugin]()
+* Extended Plugin
   * [Plugin Annotations](https://github.com/lucko/helper/wiki/helper:-Plugin-Annotations)
   * [Maven Annotations](https://github.com/lucko/helper/wiki/helper:-Maven-Annotations)
 * [Serialization](https://github.com/lucko/helper/wiki/helper:-Serialization)
-* [Item]()
 * [Menu](https://github.com/lucko/helper/wiki/helper:-GUI)
-  * [Gui]()
-  * [Paginated Gui]()
-  * [Menu Scheming]()
 
 ### Services
 * [Scoreboard](https://github.com/lucko/helper/wiki/helper:-Scoreboard)
-* [Bossbar]()
-* [Hologram]()
-* [Sign Prompt]()
-* [BungeeCord]()
 * [Profiles](https://github.com/lucko/helper/wiki/helper:-Profiles)
-* [Npc]()
 
 ### Utilities
 * [Random](https://github.com/lucko/helper/wiki/helper:-Random)
 * [Bucket](https://github.com/lucko/helper/wiki/helper:-Bucket)
-* [Cache]()
-* [Config]()
-* [Cooldown]()
-* [Predicates]()
-* [Numbers]()
-* [Gson]()
-* [Reflect]()
-* [Text]()
-
-## helper-sql
-* [helper-sql plugin]()
-* [SqlProvider]()
-* [Sql]()
-
-## helper-redis
-* [helper-redis plugin]()
-* [RedisProvider]()
-* [Redis]()
-
-## helper-mongo
-* [helper-mongo plugin]()
-* [MongoProvider]()
-* [Mongo]()
-
-## helper-lilypad
-* [LilyPad]()
-* [LilyPadNetwork]()
-* [RedirectSystem]()
 
 ## helper-js
 * [Introduction](https://github.com/lucko/helper/wiki/helper-js:-Introduction)

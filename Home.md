@@ -24,7 +24,7 @@
   * [`Plugin Annotations`](https://github.com/lucko/helper/wiki/helper:-Plugin-Annotations) - automatically create plugin.yml files for your projects using annotations
   * [`Maven Annotations`](https://github.com/lucko/helper/wiki/helper:-Maven-Annotations) - download & install maven dependencies at runtime
 * [`Serialization`](https://github.com/lucko/helper/wiki/helper:-Serialization) - immutable and GSON compatible alternatives for common Bukkit objects
-* [`Item`]() - useful classes for working with ItemStacks
+* [`Item`](null) - useful classes for working with ItemStacks
 * [`Menu`](https://github.com/lucko/helper/wiki/helper:-GUI) - lightweight and highly adaptable menu abstractions
   * [`Gui`]() - easy to use class for creating menus using a chest interface
   * [`Paginated Gui`]() - automatic pagination of menu items

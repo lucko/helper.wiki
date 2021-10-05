@@ -19,6 +19,7 @@
   * [Maven Annotations](https://github.com/lucko/helper/wiki/helper:-Maven-Annotations)
 * [Serialization](https://github.com/lucko/helper/wiki/helper:-Serialization)
 * [Menu](https://github.com/lucko/helper/wiki/helper:-GUI)
+  * [Scheme](https://github.com/lucko/helper/wiki/helper:-Menu-Scheming)
 
 ### Services
 * [Scoreboard](https://github.com/lucko/helper/wiki/helper:-Scoreboard)

@@ -32,7 +32,7 @@ In the meantime, there are [Javadocs](https://github.com/lucko/helper#modules) a
 * [`Menu`](https://github.com/lucko/helper/wiki/helper:-GUI) - lightweight and highly adaptable menu abstractions
   * `Gui` - easy to use class for creating menus using a chest interface
   * `Paginated Gui` - automatic pagination of menu items
-  * `Menu Scheming` - easily design menu layouts without having to worry about slot ids
+  * [`Menu Scheming`](https://github.com/lucko/helper/wiki/helper:-Menu-Scheming) - easily design menu layouts without having to worry about slot ids
 
 ### Services
 

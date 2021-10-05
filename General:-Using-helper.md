@@ -53,14 +53,16 @@ If you do choose to shade the helper dependency into your plugin, please ensure 
 ```gradle
 repositories {
     mavenCentral()
+
+    maven { url("https://repo.lucko.me/") }
 }
 
 dependencies {
-    compile ("me.lucko:helper:x.y.z")
-    compile ("me.lucko:helper-sql:x.y.z")
-    compile ("me.lucko:helper-redis:x.y.z")
-    compile ("me.lucko:helper-mongo:x.y.z")
-    compile ("me.lucko:helper-lilypad:x.y.z")
-    compile ("me.lucko:helper-profiles:x.y.z")
+    compileOnly ("me.lucko:helper:x.y.z")
+    compileOnly ("me.lucko:helper-sql:x.y.z")
+    compileOnly ("me.lucko:helper-redis:x.y.z")
+    compileOnly ("me.lucko:helper-mongo:x.y.z")
+    compileOnly ("me.lucko:helper-lilypad:x.y.z")
+    compileOnly ("me.lucko:helper-profiles:x.y.z")
 }
 ```

@@ -20,7 +20,7 @@ Commands.create()
             String message = c.args().subList(1, c.args().size()).stream().collect(Collectors.joining(" "));
 
             other.sendMessage("[" + sender.getName() + " --> you] " + message);
-            sender.sendMessage("[you --> " + sender.getName() + "] " + message);
+            sender.sendMessage("[you --> " + other.getName() + "] " + message);
         })
         .register(this, "msg");
 ```

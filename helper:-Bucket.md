@@ -14,7 +14,7 @@ Bucket<Player> bucket = BucketFactory.newHashSetBucket(20, PartitioningStrategie
 Events.subscribe(PlayerJoinEvent.class).handler(e -> bucket.add(e.getPlayer()));
 Events.subscribe(PlayerQuitEvent.class).handler(e -> bucket.remove(e.getPlayer()));
 
-Scheduler.runTaskRepeatingSync(() -> {
+Schedulers.async().runRepeating(() -> {
     BucketPartition<Player> part = bucket.asCycle().next();
     for (Player player : part) {
         // perform some action on player

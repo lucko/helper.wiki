@@ -22,7 +22,7 @@ Commands.create()
             other.sendMessage("[" + sender.getName() + " --> you] " + message);
             sender.sendMessage("[you --> " + other.getName() + "] " + message);
         })
-        .register(this, "msg");
+        .register("msg");
 ```
 
 All invalid usage/permission/argument messages can be altered when the command is built.
@@ -47,5 +47,5 @@ Commands.create()
                 Players.forEach(p -> p.sendMessage("Server restarting in " + countdown + " seconds!"));
             }, 20L, 20L);
         })
-        .register(this, "shutdown");
+        .register("shutdown");
 ```

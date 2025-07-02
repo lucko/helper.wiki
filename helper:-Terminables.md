@@ -32,7 +32,7 @@ handler.close();
 
 Terminables can also be bound to a CompositeTerminable. The easiest way to do this is with the fluent `bindWith(...)` method.
 
-```
+```java
 CompositeTerminable composite = CompositeTerminable.create();
 
 Events.subscribe(PlayerJoinEvent.class)
